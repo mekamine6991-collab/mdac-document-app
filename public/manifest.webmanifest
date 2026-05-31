@@ -1,0 +1,25 @@
+{
+  "name": "MDAC Document App",
+  "short_name": "MDAC Forms",
+  "description": "สร้างใบเสนอราคา ใบเสร็จ/ใบกำกับภาษี และใบวางบิล สำหรับ MDAC",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef3f8",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/mdac-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/mdac-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
